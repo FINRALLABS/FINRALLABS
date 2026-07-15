@@ -1,20 +1,13 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&color=0F172A" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&color=3E9BFE" width="100%" />
 </div>
 
 <br/>
 
 <!-- TYPEWRITER -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=850&lines=Fullstack+Developer;Software+Engineer;Building+Modern+Scalable+Applications;Architecture+%26+Performance+Focused" />
-</div>
-
-<br/>
-
-<!-- GITHUB STATS -->
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=MATTECHH&theme=dark&background=0F172A&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=FFFFFF&dates=9CA3AF" height="250" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&duration=3500&pause=1000&color=3E9BFE&center=true&vCenter=true&width=850&lines=Empresa+de+Tecnologia;Solu%C3%A7%C3%B5es+Digitais+Sob+Medida;Do+Problema+ao+Sistema+no+Ar;Websites+%C2%B7+SaaS+%C2%B7+Sistemas+%C2%B7+Design" />
 </div>
 
 <br/>
@@ -22,76 +15,43 @@
 <!-- ABOUT -->
 <div align="center">
 
-# 🚀 Sobre mim
+# 🚀 Sobre a Finral
 
-Desenvolvedor Fullstack especializado na criação de aplicações modernas, escaláveis e de alta performance, com foco em arquitetura de software, experiência do usuário e boas práticas de engenharia.
+A Finral é uma empresa de tecnologia que transforma o problema do cliente em solução construída. Recebemos o desafio real do negócio — não o pedido pronto — e planejamos, do zero, a construção técnica que resolve isso.
 
-Atualmente cursando **Análise e Desenvolvimento de Sistemas na FIAP Online 🎓**, com formação complementar em **Engenharia de Software** e **Ciência da Computação**, além de experiência prática no desenvolvimento Fullstack envolvendo frontend, backend, APIs, banco de dados e estruturação de sistemas modernos.
-
-Minha atuação é voltada ao ecossistema Fullstack moderno, desenvolvendo soluções robustas, interfaces refinadas e arquiteturas escaláveis utilizando tecnologias e padrões alinhados ao mercado atual, sempre priorizando performance, acessibilidade, componentização, experiência do usuário, organização e código limpo.
+Atuamos na régua inteira do digital: da landing page que precisa converter até o sistema complexo que precisa rodar em produção. O processo é sempre o mesmo — entender o problema, planejar a arquitetura da solução, construir e entregar funcionando.
 
 </div>
 
 <br/>
 
-<!-- MAIN STACK -->
+<!-- SERVICES -->
 <div align="center">
 
-# ⚡ Principais Tecnologias
-
-<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vite,nodejs,python,fastapi,mongodb,postgres,prisma,docker,git,github,figma" height="65" />
+# ⚡ O que fazemos
 
 </div>
 
-<br/>
-
-# 🧰 Stack Completa
-
-## 💻 Frontend
-
-HTML • CSS • Sass • JavaScript • TypeScript • React • Next.js • Vite • TailwindCSS • Styled Components
-
-<br/>
-
-## ⚙️ Backend
-
-Node.js • Python • FastAPI • REST APIs • JWT • Authentication • Prisma • Mongoose
+| Frente | Entrega |
+|---|---|
+| 🌐 **Websites** | Institucionais e comerciais, pensados para representar e converter |
+| ⚙️ **SaaS** | Da concepção do produto ao sistema em produção |
+| 🏗️ **Sistemas completos** | Soluções sob medida, integradas ao processo real do cliente |
+| 📈 **Landing Pages** | Estrutura e copy orientadas a conversão |
+| 🎨 **Design** | Identidade visual, banners e peças gráficas |
 
 <br/>
 
-## 🗄️ Banco de Dados
+<!-- PROCESS -->
+<div align="center">
 
-MongoDB • PostgreSQL • MySQL • Prisma ORM • Modelagem de Dados
+# 🧭 Como trabalhamos
 
-<br/>
+**1. Diagnóstico** — recebemos o problema do cliente e entendemos o que está por trás do pedido
+**2. Planejamento** — desenhamos a arquitetura e a tecnologia da solução
+**3. Construção** — desenvolvemos e entregamos o sistema funcionando
 
-## ⚡ Interatividade & Experiência Web
-
-GSAP • Framer Motion • Lenis • React Bits • Three.js • WebGL • ScrollTrigger
-
-<br/>
-
-## 🎨 UI/UX & Design
-
-Figma • UI Design • UX Design • Responsive Design • Design Systems • Prototyping • Photoshop
-
-<br/>
-
-## ☁️ Ferramentas & Workflow
-
-Git • GitHub • Docker • npm • pnpm • Vercel • ESLint • Prettier
-
-<br/>
-
-## 🚀 Performance & Arquitetura
-
-SPA • SSR • Componentização • Clean Code • SOLID • Responsividade • SEO • Acessibilidade • Performance Optimization • Arquitetura Escalável
-
-<br/>
-
-## 🧠 Fundamentos
-
-Algoritmos • Estrutura de Dados • Arquitetura de Software • Engenharia de Software • Padrões de Projeto
+</div>
 
 <br/>
 
@@ -100,28 +60,7 @@ Algoritmos • Estrutura de Dados • Arquitetura de Software • Engenharia de 
 
 # 🎯 Foco
 
-🧱 Arquitetura de Software • ⚡ Performance • 📈 Escalabilidade • 📦 Código Limpo • 🚀 Desenvolvimento Fullstack • 🎨 Experiência do Usuário • 🧠 Engenharia de Software
-
-</div>
-
-<br/>
-
-<!-- GIF -->
-<div align="center">
-  <img 
-    src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdjVua2lsczhscXY4NHVmd3J5bzVpaDBubW9oaWtkZHllYjZlM3ExeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/H7gdwW1UOWyRlVYpwt/giphy.gif"
-    style="border-radius: 1rem; background: transparent;"
-  />
-</div>
-
-<br/>
-
-<!-- CURRENTLY -->
-<div align="center">
-
-# 📌 Atualmente estudando
-
-Clean Architecture • Microsserviços • Docker • Inteligência Artificial • Arquitetura Escalável • Performance Web
+🧩 Solução sob medida • ⚡ Performance • 📈 Conversão • 🎨 Design integrado • 🏗️ Arquitetura escalável • 🤝 Processo consultivo
 
 </div>
 
@@ -129,13 +68,13 @@ Clean Architecture • Microsserviços • Docker • Inteligência Artificial �
 
 <!-- THANK YOU -->
 <div align="center">
-  <h3>🤝 Obrigado por visitar meu perfil!</h3>
-  <span>Construindo software moderno com foco em arquitetura, qualidade e evolução contínua 🚀</span>
+  <h3>🤝 Obrigado por visitar o perfil da Finral!</h3>
+  <span>Tecnologia que resolve problema real de negócio 🚀</span>
 </div>
 
 <br/>
 
 <!-- FOOTER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&color=0F172A" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&color=3E9BFE" width="100%" />
 </div>
